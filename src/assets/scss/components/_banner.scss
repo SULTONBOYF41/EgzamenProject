@@ -1,0 +1,68 @@
+.banner {
+    margin-top: 18px;
+
+    &-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: linear-gradient(135deg, rgba(245, 245, 245, 0.5) 0%, rgba(245, 245, 245, 0.5) 100%);
+        border-radius: 8px;
+        padding: 60px 40px;
+
+    }
+
+    &-infos {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &-subtitle-first {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 114%;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: $textColor;
+    }
+
+    &-title {
+        font-weight: 900;
+        font-size: 70px;
+        line-height: 100%;
+        text-transform: uppercase;
+        color: $textColor;
+    }
+
+    span {
+        color: $primaryColor;
+    }
+
+    &-subtitle-second {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 171%;
+        color: #727272;
+    }
+
+    &-btn {
+        max-width: 150px;
+        margin-top: 40px;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 125%;
+        text-transform: uppercase;
+        color: $white;
+        background-color: $primaryColor;
+        transition: all 0.3s ease-in-out;
+        padding: 11px 27px;
+        border-radius: 8px;
+        border: 1px solid $primaryColor;
+        
+
+        &:hover{
+            background: linear-gradient(135deg, rgba(245, 245, 245, 0.5) 0%, rgba(245, 245, 245, 0.5) 100%);
+            color: $primaryColor;
+        }
+    }
+}

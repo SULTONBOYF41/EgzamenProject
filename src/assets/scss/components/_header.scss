@@ -1,0 +1,36 @@
+.header {
+    padding: 26px 0;
+
+    &-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &-nav {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+
+    &-nav-title {
+        font-weight: 400;
+        font-size: 16px;
+        color: $textColor;
+        border-bottom: 2px solid $white;
+        padding: 12px;
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+            font-weight: 700;
+            color: #3d3d3d;
+            border-bottom: 2px solid $primaryColor;
+        }
+    }
+
+    &-right{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+}
